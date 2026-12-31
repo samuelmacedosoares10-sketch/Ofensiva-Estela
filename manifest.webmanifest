@@ -1,0 +1,36 @@
+{
+  "name": "Ofensiva — Estela",
+  "short_name": "Ofensiva",
+  "start_url": "/Ofensiva-Estela/",
+  "scope": "/Ofensiva-Estela/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f4ef",
+  "theme_color": "#100a2b",
+  "icons": [
+    {
+      "src": "/Ofensiva-Estela/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Ofensiva-Estela/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/Ofensiva-Estela/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Ofensiva-Estela/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
